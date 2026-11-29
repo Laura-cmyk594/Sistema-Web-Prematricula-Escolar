@@ -8,6 +8,10 @@ node_modules/
 **/.env
 **/.env.*
 
+# Permitir archivos de ejemplo
+!.env.example
+!**/.env.example
+
 # Documentos personales
 backend/uploads/
 
