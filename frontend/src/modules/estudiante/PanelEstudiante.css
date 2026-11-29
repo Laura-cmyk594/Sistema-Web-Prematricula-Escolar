@@ -1,0 +1,1135 @@
+/* ==========================================
+   CONFIGURACIÓN GENERAL
+========================================== */
+
+.estudiante-contenedor {
+    width: 100%;
+    min-height: 100vh;
+    background: #F4F7FB;
+    font-family: Arial, sans-serif;
+    color: #344054;
+    text-align: left;
+    line-height: 1.5;
+}
+
+.estudiante-contenedor * {
+    box-sizing: border-box;
+}
+
+
+/* ==========================================
+   ENCABEZADO
+========================================== */
+
+.estudiante-header {
+    width: 100%;
+    min-height: 75px;
+    background: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 35px;
+    gap: 15px;
+    border-bottom: 1px solid #E5EAF1;
+}
+
+.estudiante-marca,
+.estudiante-perfil {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.estudiante-logo {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    background: #1E40AF;
+    color: #FFFFFF;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.estudiante-marca h2 {
+    font-size: 17px;
+    color: #1E40AF;
+    margin: 0;
+}
+
+.estudiante-marca p {
+    font-size: 11px;
+    color: #687280;
+    margin: 4px 0 0;
+}
+
+.estudiante-avatar {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    background: #DBEAFE;
+    color: #1E40AF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.estudiante-datos-perfil {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.estudiante-datos-perfil strong {
+    font-size: 13px;
+}
+
+.estudiante-datos-perfil span {
+    color: #687280;
+    font-size: 11px;
+}
+
+.estudiante-salir {
+    border: 1px solid #D5DBE5;
+    padding: 9px 13px;
+    border-radius: 6px;
+    background: #FFFFFF;
+    color: #475467;
+    cursor: pointer;
+    margin-left: 15px;
+    font-size: 12px;
+}
+
+.estudiante-salir:hover {
+    background: #F4F7FB;
+}
+
+
+/* ==========================================
+   CUERPO PRINCIPAL
+========================================== */
+
+.estudiante-cuerpo {
+    width: 100%;
+    min-height: calc(100vh - 115px);
+    display: flex;
+    align-items: stretch;
+    background: #EDF2F8;
+}
+
+
+/* ==========================================
+   MENÚ LATERAL
+========================================== */
+
+.estudiante-menu {
+    width: 245px;
+    flex: 0 0 245px;
+    background: #FFFFFF;
+    padding: 28px 17px;
+    border-right: 1px solid #E5EAF1;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.estudiante-menu-titulo {
+    color: #98A2B3;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 0 0 20px 10px;
+}
+
+/* Todos los botones del menú tienen el mismo tamaño */
+
+.estudiante-menu button {
+    width: 100%;
+    min-height: 45px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 12px;
+    margin: 0 0 7px 0;
+    border: none;
+    border-radius: 7px;
+    background: transparent;
+    color: #687280;
+    text-align: left;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.estudiante-menu button span {
+    font-size: 18px;
+    width: 22px;
+    min-width: 22px;
+    text-align: center;
+}
+
+.estudiante-menu button:hover {
+    background: #F0F5FF;
+    color: #1E40AF;
+}
+
+.estudiante-menu button.activo {
+    background: #EAF0FF;
+    color: #1E40AF;
+    font-weight: bold;
+}
+
+/* Contador de notificaciones */
+
+.estudiante-menu button .notificaciones-contador {
+    margin-left: auto;
+    min-width: 21px;
+    width: 21px;
+    height: 21px;
+    padding: 2px;
+    border-radius: 50%;
+    background: #E65B5B;
+    color: #FFFFFF;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   CONTENIDO CENTRAL
+========================================== */
+
+.estudiante-contenido {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+    overflow-wrap: break-word;
+}
+
+
+/* ==========================================
+   BIENVENIDA
+========================================== */
+
+.estudiante-bienvenida {
+    background: #1E40AF;
+    color: #FFFFFF;
+    padding: 36px;
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+}
+
+.estudiante-bienvenida span {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    opacity: 0.85;
+}
+
+.estudiante-bienvenida h1 {
+    font-size: 29px;
+    line-height: 1.25;
+    margin: 15px 0 10px;
+    color: #FFFFFF;
+}
+
+.estudiante-bienvenida p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #EAF0FF;
+    max-width: 550px;
+}
+
+.estudiante-bienvenida button {
+    margin-top: 14px;
+    padding: 13px 20px;
+    background: #FFFFFF;
+    color: #1E40AF;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.estudiante-bienvenida button:hover {
+    background: #EAF0FF;
+}
+
+
+/* ==========================================
+   TARJETAS DE ACCESO RÁPIDO
+========================================== */
+
+.estudiante-titulo-seccion {
+    font-size: 19px;
+    color: #243247;
+    margin: 32px 0 18px;
+}
+
+.estudiante-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 20px;
+}
+
+.estudiante-tarjeta {
+    min-width: 0;
+    background: #FFFFFF;
+    padding: 22px;
+    border: 1px solid #E5EAF1;
+    border-radius: 10px;
+    text-align: left;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(30, 64, 175, 0.05);
+}
+
+.estudiante-tarjeta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+}
+
+.tarjeta-icono {
+    width: 43px;
+    height: 43px;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+}
+
+.tarjeta-icono.azul {
+    background: #EAF0FF;
+    color: #1E40AF;
+}
+
+.tarjeta-icono.verde {
+    background: #E6F7EF;
+    color: #168C58;
+}
+
+.tarjeta-icono.morado {
+    background: #F1EAFE;
+    color: #7652B5;
+}
+
+.estudiante-tarjeta h3 {
+    color: #243247;
+    font-size: 15px;
+    margin: 18px 0 9px;
+}
+
+.estudiante-tarjeta p {
+    color: #687280;
+    font-size: 12px;
+    line-height: 1.6;
+    min-height: 40px;
+}
+
+.estudiante-tarjeta strong {
+    display: block;
+    margin-top: 15px;
+    color: #1E40AF;
+    font-size: 12px;
+}
+
+
+/* ==========================================
+   INFORMACIÓN IMPORTANTE
+========================================== */
+
+.estudiante-informacion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-top: 25px;
+    padding: 20px;
+    background: #EAF3FF;
+    border-radius: 9px;
+    border-left: 4px solid #1E40AF;
+}
+
+.estudiante-informacion > div {
+    min-width: 0;
+}
+
+.estudiante-informacion h3 {
+    color: #1E40AF;
+    font-size: 14px;
+}
+
+.estudiante-informacion p {
+    color: #526177;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.estudiante-informacion > span {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    background: #1E40AF;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+
+/* ==========================================
+   PÁGINAS INTERNAS
+========================================== */
+
+.estudiante-pagina h1 {
+    font-size: 26px;
+    color: #243247;
+}
+
+.estudiante-pagina > p {
+    color: #687280;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.estudiante-vacio {
+    margin-top: 35px;
+    padding: 45px 20px;
+    text-align: center;
+    background: #FFFFFF;
+    border: 1px solid #E5EAF1;
+    border-radius: 10px;
+}
+
+.estudiante-vacio > span {
+    font-size: 40px;
+    color: #1E40AF;
+}
+
+.estudiante-vacio h3 {
+    color: #243247;
+}
+
+.estudiante-vacio p {
+    color: #687280;
+    font-size: 13px;
+}
+
+.estudiante-vacio button {
+    margin-top: 15px;
+    padding: 12px 18px;
+    background: #1E40AF;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.estudiante-error {
+    color: #B42318;
+}
+
+
+/* ==========================================
+   MIS SOLICITUDES
+========================================== */
+
+.solicitudes-resumen {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0 15px;
+    color: #344054;
+    font-size: 13px;
+}
+
+.solicitudes-resumen span {
+    color: #687280;
+}
+
+.solicitudes-lista {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    max-width: 900px;
+}
+
+.solicitud-item {
+    background: #FFFFFF;
+    padding: 23px;
+    border: 1px solid #E5EAF1;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(30, 64, 175, 0.04);
+}
+
+.solicitud-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #E5EAF1;
+}
+
+.solicitud-etiqueta {
+    color: #98A2B3;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.solicitud-cabecera h3 {
+    margin: 7px 0 0;
+    color: #243247;
+    font-size: 16px;
+}
+
+.solicitud-estado {
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.solicitud-estado.pendiente {
+    background: #FFF4DB;
+    color: #B54708;
+}
+
+.solicitud-estado.aprobada {
+    background: #E6F7EF;
+    color: #168C58;
+}
+
+.solicitud-estado.rechazada {
+    background: #FEE4E2;
+    color: #B42318;
+}
+
+.solicitud-estado.otro {
+    background: #F2F4F7;
+    color: #475467;
+}
+
+.solicitud-detalles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding-top: 18px;
+}
+
+.solicitud-detalles div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.solicitud-detalles span {
+    color: #98A2B3;
+    font-size: 12px;
+}
+
+.solicitud-detalles strong {
+    color: #344054;
+    font-size: 14px;
+}
+
+.solicitudes-mensaje {
+    margin-top: 30px;
+    padding: 35px;
+    background: #FFFFFF;
+    border-radius: 10px;
+    text-align: center;
+    color: #526177;
+}
+
+.solicitudes-mensaje span {
+    font-size: 30px;
+}
+
+.solicitudes-error {
+    margin-top: 25px;
+    padding: 20px;
+    background: #FEE4E2;
+    border-left: 4px solid #B42318;
+    border-radius: 8px;
+    color: #912018;
+}
+
+.solicitudes-error p {
+    margin: 8px 0 0;
+    font-size: 13px;
+}
+
+
+/* ==========================================
+   INSTITUCIONES EDUCATIVAS
+========================================== */
+
+.lista-instituciones {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.institucion-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: #FFFFFF;
+    border: 1px solid #E5EAF1;
+    border-radius: 9px;
+}
+
+.institucion-item > span {
+    font-size: 25px;
+    color: #1E40AF;
+}
+
+.institucion-item h3 {
+    font-size: 14px;
+    color: #344054;
+}
+
+.institucion-item p {
+    font-size: 12px;
+    color: #687280;
+}
+
+
+/* ==========================================
+   AYUDA Y SOPORTE
+========================================== */
+
+.estudiante-ayuda-card {
+    max-width: 480px;
+    margin-top: 30px;
+    padding: 35px;
+    background: #FFFFFF;
+    border: 1px solid #E5EAF1;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.estudiante-ayuda-card > span {
+    width: 45px;
+    height: 45px;
+    margin: auto;
+    background: #EAF0FF;
+    color: #1E40AF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 25px;
+}
+
+.estudiante-ayuda-card h2 {
+    color: #243247;
+}
+
+.estudiante-ayuda-card p {
+    font-size: 13px;
+    color: #687280;
+    line-height: 1.6;
+}
+
+.estudiante-ayuda-card a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: #168C58;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   NOTIFICACIONES
+========================================== */
+
+.notificaciones-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.notificaciones-cabecera h1 {
+    margin-bottom: 8px;
+}
+
+.notificaciones-cabecera p {
+    color: #84909E;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.notificaciones-actualizar {
+    background: #1E40AF;
+    color: #FFFFFF;
+    border: none;
+    padding: 11px 17px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.notificaciones-actualizar:hover {
+    background: #17358F;
+}
+
+.notificaciones-actualizar:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.notificaciones-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 900px;
+}
+
+.notificacion-item {
+    width: 100%;
+    background: #FFFFFF;
+    border: 1px solid #E5EAF1;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
+}
+
+.notificacion-icono {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    background: #EAF0FF;
+    color: #1E40AF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    font-size: 21px;
+}
+
+.notificacion-contenido {
+    flex: 1;
+    min-width: 0;
+}
+
+.notificacion-titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.notificacion-titulo strong {
+    color: #293B4D;
+    font-size: 14px;
+}
+
+.notificacion-contenido > p {
+    color: #637284;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 14px;
+}
+
+.notificacion-estado {
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.notificacion-estado.no-leida {
+    background: #FFF3D9;
+    color: #A87519;
+}
+
+.notificacion-estado.leida {
+    background: #E0F4E9;
+    color: #25834D;
+}
+
+.notificacion-informacion {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: #8995A2;
+    font-size: 12px;
+}
+
+
+/* ==========================================
+   PIE DE PÁGINA
+========================================== */
+
+.estudiante-footer {
+    width: 100%;
+    padding: 17px;
+    background: #FFFFFF;
+    color: #98A2B3;
+    text-align: center;
+    font-size: 11px;
+    border-top: 1px solid #E5EAF1;
+}
+
+
+/* ==========================================
+   RESPONSIVE - TABLET
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .estudiante-tarjetas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* ==========================================
+   RESPONSIVE - TABLET Y MÓVIL
+========================================== */
+
+@media (max-width: 700px) {
+
+    .estudiante-header {
+        height: auto;
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .estudiante-perfil {
+        flex-wrap: wrap;
+    }
+
+    .estudiante-cuerpo {
+        flex-direction: column;
+    }
+
+    /*
+       IMPORTANTE:
+       El menú permanece vertical.
+       No se distribuyen los botones horizontalmente.
+    */
+
+    .estudiante-menu {
+        width: 100%;
+        flex: 0 0 auto;
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        border-right: none;
+        border-bottom: 1px solid #E5EAF1;
+    }
+
+    .estudiante-menu-titulo {
+        width: 100%;
+        margin: 5px 0 12px 5px;
+    }
+
+    .estudiante-menu button {
+        width: 100%;
+        min-height: 45px;
+        margin: 0 0 6px 0;
+        justify-content: flex-start;
+    }
+
+    .estudiante-contenido {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .estudiante-tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .lista-instituciones {
+        grid-template-columns: 1fr;
+    }
+
+    .estudiante-bienvenida {
+        padding: 25px;
+    }
+
+    .estudiante-bienvenida h1 {
+        font-size: 23px;
+    }
+
+}
+
+
+/* ==========================================
+   RESPONSIVE - CELULARES PEQUEÑOS
+========================================== */
+
+@media (max-width: 430px) {
+
+    .estudiante-datos-perfil {
+        display: none;
+    }
+
+    .estudiante-salir {
+        margin-left: 0;
+    }
+
+    .estudiante-menu {
+        padding: 12px;
+    }
+
+    .estudiante-menu button {
+        width: 100%;
+        min-height: 44px;
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .estudiante-contenido {
+        padding: 15px;
+    }
+
+    .solicitudes-resumen {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .solicitud-detalles {
+        grid-template-columns: 1fr;
+    }
+
+    .solicitud-item {
+        padding: 18px;
+    }
+
+    .notificaciones-cabecera {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .notificacion-item {
+        padding: 15px;
+    }
+
+    .notificacion-titulo {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+/* =========================================
+   MIS DOCUMENTOS DEL ESTUDIANTE
+========================================= */
+
+.documentos-estudiante {
+    width: 100%;
+}
+
+.documentos-estudiante-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.documento-estudiante-item {
+    background: white;
+    padding: 22px;
+    border: 1px solid #e7ebef;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+    transition: 0.2s ease;
+}
+
+.documento-estudiante-item:hover {
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.07);
+}
+
+.documento-estudiante-cabecera {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    padding-bottom: 17px;
+    border-bottom: 1px solid #edf0f2;
+}
+
+.documento-estudiante-cabecera h3 {
+    margin: 8px 0;
+    color: #263445;
+    font-size: 17px;
+}
+
+.documento-estudiante-cabecera p {
+    margin: 0;
+    color: #8793a1;
+    font-size: 13px;
+}
+
+/* ESTADOS DE LOS DOCUMENTOS */
+
+.documento-estado-estudiante {
+    display: inline-block;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.documento-estado-estudiante.aprobado {
+    background: #e0f4e9;
+    color: #25834d;
+}
+
+.documento-estado-estudiante.rechazado {
+    background: #fbe6e6;
+    color: #b53d3d;
+}
+
+.documento-estado-estudiante.pendiente {
+    background: #fff3d9;
+    color: #a87519;
+}
+
+/* INFORMACIÓN DEL DOCUMENTO */
+
+.documento-estudiante-detalle {
+    padding-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.documento-estudiante-detalle > span {
+    color: #788596;
+    font-size: 13px;
+}
+
+/* OBSERVACIONES DEL ADMINISTRADOR */
+
+.documento-observacion {
+    background: #fff8e9;
+    border-left: 4px solid #e5ae45;
+    padding: 14px 16px;
+    border-radius: 7px;
+}
+
+.documento-observacion strong {
+    color: #8b651d;
+    font-size: 13px;
+}
+
+.documento-observacion p {
+    color: #665638;
+    font-size: 13px;
+    margin: 7px 0 0;
+    line-height: 1.5;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 600px) {
+
+    .documento-estudiante-item {
+        padding: 17px;
+    }
+
+    .documento-estudiante-cabecera {
+        flex-direction: column;
+    }
+
+    .documento-estado-estudiante {
+        align-self: flex-start;
+    }
+
+}
+
+/* =========================================
+   CORRECCIÓN DE DOCUMENTOS RECHAZADOS
+========================================= */
+
+.documento-correccion {
+    margin-top: 20px;
+    padding: 18px;
+    background: #fff8f0;
+    border: 1px solid #f2dfc9;
+    border-radius: 10px;
+}
+
+.documento-correccion h4 {
+    margin: 0 0 8px;
+    color: #a65b20;
+    font-size: 16px;
+}
+
+.documento-correccion > p {
+    color: #745d49;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.documento-correccion label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.boton-corregir-documento {
+    margin-top: 12px;
+    padding: 11px 17px;
+    background: #176b50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton-corregir-documento:hover {
+    background: #10583f;
+}
+
+.boton-corregir-documento:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

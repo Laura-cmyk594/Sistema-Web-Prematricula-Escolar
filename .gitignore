@@ -1,0 +1,28 @@
+# Dependencias
+node_modules/
+**/node_modules/
+
+# Archivos privados
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Documentos personales
+backend/uploads/
+
+# Archivos generados
+frontend/dist/
+dist/
+
+# Registros
+*.log
+npm-debug.log*
+
+# Configuración local
+.vscode/
+.idea/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

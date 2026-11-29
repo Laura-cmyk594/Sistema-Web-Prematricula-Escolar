@@ -1,0 +1,516 @@
+.admin-contenedor {
+    min-height: 100vh;
+    background: #f4f6fa;
+    font-family: Arial, sans-serif;
+    color: #263445;
+}
+
+.admin-encabezado {
+    background: white;
+    min-height: 85px;
+    padding: 15px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.admin-marca,
+.admin-usuario {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.admin-logo {
+    width: 48px;
+    height: 48px;
+    background: #176b50;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 19px;
+}
+
+.admin-marca h2 {
+    margin: 0;
+    font-size: 19px;
+}
+
+.admin-marca span,
+.admin-datos-usuario span {
+    color: #788596;
+    font-size: 13px;
+}
+
+.admin-avatar {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    background: #e2f1eb;
+    color: #176b50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.admin-datos-usuario {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.admin-boton-salir {
+    border: none;
+    background: #fbeaea;
+    color: #bd4545;
+    padding: 11px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+.admin-contenido {
+    padding: 35px;
+    max-width: 1600px;
+    margin: auto;
+}
+
+.admin-bienvenida {
+    margin-bottom: 28px;
+}
+
+.admin-bienvenida h1 {
+    font-size: 27px;
+    margin: 0 0 9px;
+}
+
+.admin-bienvenida p {
+    color: #788596;
+    margin: 0;
+}
+
+.admin-resumen {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.admin-tarjeta {
+    background: white;
+    padding: 23px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.admin-tarjeta span {
+    color: #687789;
+    font-size: 14px;
+}
+
+.admin-tarjeta strong {
+    font-size: 30px;
+    color: #176b50;
+}
+
+.admin-tarjeta small {
+    color: #929eaa;
+}
+
+.admin-seccion-solicitudes {
+    background: white;
+    padding: 25px;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.admin-titulo-seccion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.admin-titulo-seccion h2 {
+    margin: 0 0 8px;
+    font-size: 21px;
+}
+
+.admin-titulo-seccion p {
+    margin: 0;
+    color: #8793a1;
+    font-size: 14px;
+}
+
+.admin-boton-actualizar {
+    background: #176b50;
+    color: white;
+    border: none;
+    padding: 11px 17px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.admin-boton-actualizar:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.admin-tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.admin-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1050px;
+}
+
+.admin-tabla th {
+    background: #f3f7f5;
+    color: #526276;
+    font-size: 12px;
+    text-align: left;
+    padding: 15px 12px;
+    white-space: nowrap;
+}
+
+.admin-tabla td {
+    padding: 17px 12px;
+    border-bottom: 1px solid #edf0f2;
+    font-size: 13px;
+}
+
+.admin-tabla tbody tr:hover {
+    background: #fafcfb;
+}
+
+.admin-estado {
+    display: inline-block;
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.admin-estado.pendiente {
+    background: #fff3d9;
+    color: #a87519;
+}
+
+.admin-estado.aprobada {
+    background: #e0f4e9;
+    color: #25834d;
+}
+
+.admin-estado.rechazada {
+    background: #fbe6e6;
+    color: #b53d3d;
+}
+
+.admin-estado.sin-estado {
+    background: #edf0f2;
+    color: #65717e;
+}
+
+.admin-mensaje {
+    text-align: center;
+    padding: 45px 15px;
+    color: #788596;
+    background: #fafcfb;
+    border-radius: 10px;
+}
+
+.admin-error {
+    background: #fff0f0;
+    padding: 20px;
+    border-radius: 9px;
+    color: #b53d3d;
+    text-align: center;
+}
+
+.admin-error button {
+    background: #b53d3d;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+@media (max-width: 900px) {
+
+    .admin-resumen {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .admin-contenido {
+        padding: 25px 18px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .admin-encabezado {
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .admin-usuario {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .admin-boton-salir {
+        margin-left: 0;
+    }
+
+    .admin-resumen {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-titulo-seccion {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-seccion-solicitudes {
+        padding: 17px;
+    }
+
+}
+/* ACCIONES DE LAS SOLICITUDES */
+
+.admin-acciones {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.admin-boton-aprobar,
+.admin-boton-rechazar {
+    border: none;
+    padding: 9px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    white-space: nowrap;
+}
+
+.admin-boton-aprobar {
+    background: #e0f4e9;
+    color: #25834d;
+}
+
+.admin-boton-aprobar:hover {
+    background: #c9ead7;
+}
+
+.admin-boton-rechazar {
+    background: #fbe6e6;
+    color: #b53d3d;
+}
+
+.admin-boton-rechazar:hover {
+    background: #f4d0d0;
+}
+
+.admin-sin-acciones {
+    color: #8793a1;
+    font-size: 12px;
+}
+
+/* =========================================
+   GESTIÓN DE USUARIOS
+========================================= */
+
+.admin-seccion-usuarios {
+    background: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* Botón de acceso a gestión de usuarios */
+
+.admin-boton-usuarios {
+    margin-top: 18px;
+    background: #176b50;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.admin-boton-usuarios:hover {
+    background: #10583f;
+    transform: translateY(-2px);
+}
+
+/* Selector de roles */
+
+.admin-selector-rol {
+    min-width: 135px;
+    padding: 9px 12px;
+    border: 1px solid #dce4df;
+    border-radius: 8px;
+    background: #f8faf9;
+    color: #263445;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.admin-selector-rol:hover {
+    border-color: #176b50;
+}
+
+.admin-selector-rol:focus {
+    border-color: #176b50;
+    box-shadow: 0 0 0 3px rgba(23, 107, 80, 0.12);
+}
+
+.admin-selector-rol:disabled {
+    background: #edf0f2;
+    color: #8793a1;
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+/* Identificar la cuenta del administrador actual */
+
+.admin-texto-propio {
+    display: block;
+    margin-top: 6px;
+    color: #176b50;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* Efecto al pasar sobre la tabla de usuarios */
+
+.admin-seccion-usuarios .admin-tabla tbody tr {
+    transition: background 0.2s ease;
+}
+
+.admin-seccion-usuarios .admin-tabla tbody tr:hover {
+    background: #f3f8f5;
+}
+
+/* Ajustes para pantallas pequeñas */
+
+@media (max-width: 600px) {
+
+    .admin-seccion-usuarios {
+        padding: 17px;
+    }
+
+    .admin-boton-usuarios {
+        width: 100%;
+    }
+
+    .admin-selector-rol {
+        min-width: 120px;
+    }
+
+}
+
+/* =========================================
+   REVISIÓN DE DOCUMENTOS
+========================================= */
+
+.admin-seccion-documentos {
+    background: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.admin-seccion-documentos .admin-tabla {
+    min-width: 1300px;
+}
+
+/* Botón para visualizar documentos */
+
+.admin-boton-ver {
+    background: #e8f0fc;
+    color: #2862a5;
+    border: none;
+    padding: 9px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.2s ease;
+}
+
+.admin-boton-ver:hover {
+    background: #d5e5fa;
+}
+
+/* Organización de los botones */
+
+.admin-seccion-documentos .admin-acciones {
+    flex-wrap: wrap;
+    max-width: 260px;
+}
+
+/* Botones deshabilitados */
+
+.admin-seccion-documentos button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* Observaciones */
+
+.admin-seccion-documentos td {
+    max-width: 220px;
+    overflow-wrap: anywhere;
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 600px) {
+
+    .admin-seccion-documentos {
+        padding: 17px;
+    }
+
+    .admin-seccion-documentos .admin-titulo-seccion {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-seccion-documentos .admin-boton-actualizar {
+        width: 100%;
+    }
+
+}
