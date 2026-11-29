@@ -1,0 +1,10 @@
+REPOSITORIO DEL SISTEMA WEB DE PRE-MATRÍCULA ESCOLAR
+
+Enlace de GitHub:
+
+https://github.com/Laura-cmyk594/Sistema-Web-Prematricula-Escolar
+
+Rama principal: main
+
+Herramientas de versionamiento:
+Git y GitHub.
